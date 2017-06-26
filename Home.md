@@ -8,8 +8,8 @@ This is a simulator that accepts several inputs of two types, food and exercise,
 ![](https://github.com/bprakg/simulator-bloodsugar/blob/master/HealthIQ-simulator.jpg)
 
 1)  This is a spring boot app with auto load on run.
-2)  GET - <ip:port>/<context>//simulator/<String> - Gets GI or EI values based on string.
-3)  POST - <ip:port>/<context>//simulator - Post to simulator.  Input format is as follows
+2)  GET - simulator/querystring - Gets GI or EI values based on string.
+3)  POST - /simulator - Post to simulator.  Input format is as follows
 
 [
 	{
