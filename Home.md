@@ -26,10 +26,11 @@ docker run -it -p 8080:8080 -t bprakg/healthiq-bloodsugar-simulator
 
 http://ip:8080/simulator/
 
-Input-output Samples
-### 
-[
-	{
+### Input-output Samples
+***
+
+
+[{
 		"alteringEvent":"Food",
 		"indexValue":80,
 		"hour":11,
@@ -43,10 +44,13 @@ Input-output Samples
 		"hour":17,
 		"minute":15
 		
-	}
+	###}
 ]
 
-Sample Output json is as follows
+### Sample Output json is as follows 
+***
+
+
 [
     {
         "simulationTime": {
