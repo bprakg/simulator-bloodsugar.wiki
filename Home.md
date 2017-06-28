@@ -7,7 +7,7 @@ This is a simulator that accepts several inputs of two types, food and exercise,
 
 ![](https://github.com/bprakg/simulator-bloodsugar/blob/master/HealthIQ-simulator.jpg)
 
-Using the application
+### Using the application
 ***
 
 1)  This is a spring boot app with auto load on run.
@@ -95,13 +95,14 @@ Sample Output json is as follows
         "glycation": 0
     },
 
-Building and running
+### Building and running
 
 ***
-basic build
-mvn clean install java -jar target/*.jar
-if docker available then "mvn clean package docker:build"
-docker run -p 8080:8080 -t healthiq/bloodsugar
-from docker hub: docker run -it -p 8080:8080 -t healthiq/bloodsugar
+basic build  
+mvn clean install java -jar target/*.jar  
+if docker available then "mvn clean package docker:build"    
+"docker run -p 8080:8080 -t healthiq/bloodsugar"    
+from docker hub:   
+docker run -it -p 8080:8080 -t bprakg/healthiq-bloodsugar-simulator     
 
 http://ip:8080/simulator/
