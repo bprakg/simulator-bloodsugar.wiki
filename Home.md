@@ -7,8 +7,11 @@ This is a simulator that accepts several inputs of two types, food and exercise,
 
 ![](https://github.com/bprakg/simulator-bloodsugar/blob/master/HealthIQ-simulator.jpg)
 
+Using the application
+***
+
 1)  This is a spring boot app with auto load on run.
-2)  GET - simulator/querystring - Gets GI or EI values based on string.
+2)  GET - simulator/querystring - Gets GI or EI values based on string.  Example query string to get exercise index for 'Bench Press' - http://192.168.99.100:8080/simulator/bench
 3)  POST - /simulator - Post to simulator.  Input format is as follows
 
 [
@@ -30,7 +33,6 @@ This is a simulator that accepts several inputs of two types, food and exercise,
 ]
 
 Sample Output json is as follows
-
 [
     {
         "simulationTime": {
@@ -93,3 +95,13 @@ Sample Output json is as follows
         "glycation": 0
     },
 
+Building and running
+
+***
+basic build
+mvn clean install java -jar target/*.jar
+if docker available then "mvn clean package docker:build"
+docker run -p 8080:8080 -t healthiq/bloodsugar
+from docker hub: docker run -it -p 8080:8080 -t healthiq/bloodsugar
+
+http://ip:8080/simulator/
