@@ -14,6 +14,20 @@ This is a simulator that accepts several inputs of two types, food and exercise,
 2)  GET - simulator/querystring - Gets GI or EI values based on string.  Example query string to get exercise index for 'Bench Press' - http://127.0.0.1:8080/simulator/bench
 3)  POST - /simulator - Post to simulator.  Input format is as follows
 
+### Building and running
+
+***
+basic build  
+mvn clean install java -jar target/*.jar  
+if docker available then "mvn clean package docker:build"    
+"docker run -p 8080:8080 -t healthiq/bloodsugar"    
+from docker hub:   
+docker run -it -p 8080:8080 -t bprakg/healthiq-bloodsugar-simulator     
+
+http://ip:8080/simulator/
+
+Input-output Samples
+### 
 [
 	{
 		"alteringEvent":"Food",
@@ -94,15 +108,3 @@ Sample Output json is as follows
         "bloodSugar": 80,
         "glycation": 0
     },
-
-### Building and running
-
-***
-basic build  
-mvn clean install java -jar target/*.jar  
-if docker available then "mvn clean package docker:build"    
-"docker run -p 8080:8080 -t healthiq/bloodsugar"    
-from docker hub:   
-docker run -it -p 8080:8080 -t bprakg/healthiq-bloodsugar-simulator     
-
-http://ip:8080/simulator/
