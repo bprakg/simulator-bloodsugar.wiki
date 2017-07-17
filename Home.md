@@ -13,11 +13,14 @@ This is a simulator that accepts several inputs of two types, food and exercise,
 1)  This is a spring boot app with auto load on run.
 2)  GET - simulator/querystring - Gets GI or EI values based on string.  Example query string to get exercise index for 'Bench Press' - http://127.0.0.1:8080/simulator/bench
 3)  POST - /simulator - Post to simulator.  Input format is as follows
+4)  GET/POST/PUT - /api/foods - get, add, amend Food index
+4)  GET/POST/PUT - /api/exercisess - get, add, amend exercise index
 
 ### Building and running
 
 ***
 basic build  
+Run 'npm run build' from app, copy build folder entries into resources/static
 mvn clean install java -jar target/*.jar  
 if docker available then "mvn clean package docker:build"    
 "docker run -p 8080:8080 -t healthiq/bloodsugar"    
