@@ -11,10 +11,11 @@ This is a simulator that accepts several inputs of two types, food and exercise,
 ***
 
 1)  This is a spring boot app with auto load on run.
-2)  GET - simulator/querystring - Gets GI or EI values based on string.  Example query string to get exercise index for 'Bench Press' - http://127.0.0.1:8080/simulator/bench
+2)  Visit ip:port/ to view the index page of this site.
 3)  POST - /simulator - Post to simulator.  Input format is as follows
 4)  GET/POST/PUT - /api/foods - get, add, amend Food index
-4)  GET/POST/PUT - /api/exercisess - get, add, amend exercise index
+5)  GET/POST/PUT - /api/exercisess - get, add, amend exercise index
+6)  GET - simulator/querystring - Gets GI or EI values based on string.  Example query string to get exercise index for 'Bench Press' - http://127.0.0.1:8080/simulator/bench
 
 ### Building and running
 
